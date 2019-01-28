@@ -2,9 +2,7 @@
 
 After 3 years using Git for version control, I've found best practices model for myself. It's good for branching, deploy management. 
 
-<center>
 ![Git Model](http://t-rex.click/storage/article/2017/git-process/git-model.jpeg)
-</center>
 
 <br>
 
